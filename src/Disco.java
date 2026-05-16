@@ -11,6 +11,25 @@ public class Disco {
     Scanner entrada = new Scanner(System.in);
     
     // metodos -> comportamiento o accion del objeto
+
+    //Constructor por defecto
+    public Disco() {}
+
+    // Constructor 1
+    public Disco(String nombre, String banda, String codigo_tipo, int fecha, int tracks){
+        this.nombre = nombre;
+        this.banda = banda;
+        this.codigo_tipo = codigo_tipo;
+        this.fecha = fecha;
+        this.tracks = tracks;
+    }
+
+    // Constructor 2
+    public Disco(int precio,boolean es_deluxe){
+        this.precio = precio;
+        this.es_deluxe = es_deluxe;
+    }
+
     //METODOS getters & setters
     public String getNombre() {
         return nombre;
@@ -42,22 +61,7 @@ public class Disco {
     public void setTracks(int tracks) {
         this.tracks = tracks;
     }
-     //Este metodo sirve para mostrar el sotck que hay de cada disco
-    public void stock(int unidades,boolean hay_stock){
-        if (unidades == 5){
-            System.out.println("Casi no quedan unidades disponibles!");
-        }if (unidades <=25){
-            System.out.println("Estan quedando pocas unidades disponibles!");
-        }
-        if (unidades >= 50){
-            System.out.println("Hay unidades disponibles!");
-        }
-        if (unidades >= 100){
-            System.out.println("Hay muchas unidades disponibles!");
-        }
-        
 
-    }
      //Este metodo pregunta el tipo de categoria y va cambiando el precio del disco
     public void categoria(){
         if (es_deluxe == true){
