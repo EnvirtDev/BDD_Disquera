@@ -7,7 +7,7 @@ public class App {
         disco1.setFecha(1999);
         disco1.setTracks(14);
 
-        System.out.println("Disco: "+disco1.getNombre());
+        System.out.println("Disco: "+disco1.getNombre())
         System.out.println("Banda: "+disco1.getBanda());
         System.out.println("Codigo: "+disco1.getCodigo_tipo());
         System.out.println("Año: "+disco1.getFecha());
